@@ -60,6 +60,31 @@ Local Markdown memory for Codex, with project notes, opt-in reviews and reusable
 </tr>
 </table>
 
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/wind127">
+    <img src="https://github-stats-extended.vercel.app/api?username=wind127&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent&title_color=c9f56d&text_color=9aa4b2&icon_color=67e8f9" alt="wind127's GitHub stats" height="165">
+  </a>
+  <a href="https://github.com/wind127?tab=repositories">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=wind127&layout=compact&langs_count=6&hide_border=true&theme=transparent&title_color=c9f56d&text_color=9aa4b2" alt="Top languages" height="165">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/wind127">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=wind127&bg_color=00000000&color=9aa4b2&line=c9f56d&point=67e8f9&area=true&hide_border=true&custom_title=Contribution%20activity" alt="Contribution activity graph" width="100%">
+  </a>
+</p>
+
+## Tech stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,typescript,javascript,kotlin,cs,html,css,git,github&theme=dark&perline=9" alt="Python, TypeScript, JavaScript, Kotlin, C#, HTML, CSS, Git and GitHub">
+  </a>
+</p>
+
 ## What I care about
 
 - **Evidence before confidence** — make actions, sources and changes easy to inspect.
@@ -86,3 +111,4 @@ Local Markdown memory for Codex, with project notes, opt-in reviews and reusable
 [![GitHub](https://img.shields.io/badge/GitHub-wind127-11151a?style=flat-square&logo=github&logoColor=ffffff)](https://github.com/wind127)
 
 </div>
+
