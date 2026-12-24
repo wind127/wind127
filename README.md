@@ -79,7 +79,7 @@ Mobile review desk for replying to review comments from your phone, inspecting d
 </tr>
 </table>
 
-**Try in your browser:** [DiveBench](https://wind127.github.io/DiveBench/) · [SkyGuide](https://wind127.github.io/SkyGuide/) · [SkySkill](https://wind127.github.io/SkySkill/) · [AI CatchUp](https://wind127.github.io/ai-catchup/) · [The Last Fry](https://wind127.github.io/last-fry/) · [Crumb Cut](https://crumb-cut-cats.savory-toad-2430.chatgpt.site/)
+**Try in your browser:** [DiveBench](https://wind127.github.io/DiveBench/) · [SkyGuide](https://wind127.github.io/SkyGuide/) · [SkySkill](https://wind127.github.io/SkySkill/) · [AI CatchUp](https://wind127.github.io/ai-catchup/) · [Tulip Live](https://wind127.github.io/tulip-live/) · [Grainplan](https://wind127.github.io/grainplan/) · [Two AM (solo)](https://wind127.github.io/two-am/) · [The Last Fry](https://wind127.github.io/last-fry/) · [Crumb Cut](https://wind127.github.io/crumbcut/) · [Wanyao World](https://wind127.github.io/wanyao-world/)
 
 ## Project directory
 
@@ -146,12 +146,12 @@ All 30 public original repositories ship with bilingual **English + 简体中文
 
 | Project | What it does |
 | --- | --- |
-| [tulip-live](https://github.com/wind127/tulip-live) | Local rehearsal studio for interactive streamers with dancing bears, 33-runner drills and 1080×1920 WebM capture |
-| [grainplan](https://github.com/wind127/grainplan) | Offline 2D sheet-layout planner with cut-by-cut replay, geometry checks and benchmarks |
-| [two-am](https://github.com/wind127/two-am) | Pixel apartment for night-owl friend groups with rooftop lights, notes, radio and 2 AM group photos |
+| [tulip-live](https://github.com/wind127/tulip-live) | Local rehearsal studio for interactive streamers with dancing bears, 33-runner drills and 1080×1920 WebM capture ([try online](https://wind127.github.io/tulip-live/)) |
+| [grainplan](https://github.com/wind127/grainplan) | Offline 2D sheet-layout planner with cut-by-cut replay, geometry checks and benchmarks ([open online](https://wind127.github.io/grainplan/)) |
+| [two-am](https://github.com/wind127/two-am) | Pixel apartment for night-owl friend groups with rooftop lights, notes, radio and 2 AM group photos ([solo preview](https://wind127.github.io/two-am/)) |
 | [last-fry](https://github.com/wind127/last-fry) | 15-second offline/online seagull battle game with replays and clip export ([play](https://wind127.github.io/last-fry/)) |
-| [crumbcut](https://github.com/wind127/crumbcut) | Bilingual one-cut snack-splitting browser game for two cats ([play](https://crumb-cut-cats.savory-toad-2430.chatgpt.site/)) |
-| [wanyao-world](https://github.com/wind127/wanyao-world) | Offline 100-character parallel-timeline world simulator in a single HTML file |
+| [crumbcut](https://github.com/wind127/crumbcut) | Bilingual one-cut snack-splitting browser game for two cats ([play](https://wind127.github.io/crumbcut/)) |
+| [wanyao-world](https://github.com/wind127/wanyao-world) | Offline 100-character parallel-timeline world simulator in a single HTML file ([play online](https://wind127.github.io/wanyao-world/)) |
 
 </details>
 
