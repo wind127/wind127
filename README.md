@@ -5,7 +5,7 @@
 ### Local-first tools for AI-assisted work, agent observability and human-in-the-loop workflows
 
 [![Local-first](https://img.shields.io/badge/Local--first-11151a?style=flat-square&logo=github&logoColor=c9f56d&labelColor=11151a&color=c9f56d)](https://github.com/wind127?tab=repositories)
-[![30 Public Projects](https://img.shields.io/badge/Public%20Projects-30-11151a?style=flat-square&labelColor=11151a&color=67e8f9)](#project-directory)
+[![31 Public Projects](https://img.shields.io/badge/Public%20Projects-31-11151a?style=flat-square&labelColor=11151a&color=67e8f9)](#project-directory)
 [![Bilingual Docs](https://img.shields.io/badge/Docs-EN%20%7C%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-11151a?style=flat-square&labelColor=11151a&color=f8d477)](#中文简介)
 
 </div>
@@ -83,7 +83,7 @@ Mobile review desk for replying to review comments from your phone, inspecting d
 
 ## Project directory
 
-All 30 public original repositories ship with bilingual **English + 简体中文** homepages and local-first workflows.
+All 31 public original repositories ship with bilingual **English + 简体中文** homepages and local-first workflows.
 
 <details open>
 <summary><strong>Coding agents & computer use (6)</strong></summary>
@@ -115,10 +115,11 @@ All 30 public original repositories ship with bilingual **English + 简体中文
 </details>
 
 <details>
-<summary><strong>Academic & long-form writing workflows (6)</strong></summary>
+<summary><strong>Academic & long-form writing workflows (7)</strong></summary>
 
 | Project | What it does |
 | --- | --- |
+| [academic-figures](https://github.com/wind127/academic-figures) | Codex skill turning papers into editable PowerPoint method diagrams and reproducible plots |
 | [InkProof](https://github.com/wind127/InkProof) | Reply to Codex review comments from your phone and approve diffs in the same session |
 | [parallel-paper](https://github.com/wind127/parallel-paper) | Side-by-side Chinese/English academic writing workspace with mismatch checks and AI sync |
 | [thesis-workflow](https://github.com/wind127/thesis-workflow) | End-to-end thesis workflow with two reproducible 85-page XeLaTeX studies, guides and templates |
@@ -200,7 +201,7 @@ All 30 public original repositories ship with bilingual **English + 简体中文
 
 我在做一组面向 AI 协作的本地优先工具，关注 **coding agent 可观测性、电脑操控评测、个人记忆与提示词管理，以及人机协同审阅工作流**。
 
-30 个公开原创仓库均提供中英双语主页，代表项目包括 [Agent Lens](https://github.com/wind127/agent-lens)、[橡果签 PromptAcorn](https://github.com/wind127/prompt-acorn)、[SpareMouse](https://github.com/wind127/sparemouse)、[SkySkill](https://github.com/wind127/SkySkill)、[SkyGuide](https://github.com/wind127/SkyGuide)、[DiveBench](https://github.com/wind127/DiveBench)、[InterviewPilot](https://github.com/wind127/InterviewPilot)、[InkProof](https://github.com/wind127/InkProof) 与 [团团放送局 Tulip Live](https://github.com/wind127/tulip-live)。
+31 个公开原创仓库均提供中英双语主页，代表项目包括 [Agent Lens](https://github.com/wind127/agent-lens)、[橡果签 PromptAcorn](https://github.com/wind127/prompt-acorn)、[SpareMouse](https://github.com/wind127/sparemouse)、[SkySkill](https://github.com/wind127/SkySkill)、[SkyGuide](https://github.com/wind127/SkyGuide)、[DiveBench](https://github.com/wind127/DiveBench)、[InterviewPilot](https://github.com/wind127/InterviewPilot)、[InkProof](https://github.com/wind127/InkProof) 与 [团团放送局 Tulip Live](https://github.com/wind127/tulip-live)。
 
 > 让 AI 做更多事，也让人更清楚它做了什么。
 
